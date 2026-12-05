@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Senoviq Bathware | Coming Soon</title>
+<meta name="description" content="Senoviq Bathware is opening soon. Toilets, wash basins, urinals, taps and faucets. Contact us on 9974420008.">
+<meta name="theme-color" content="#0e9aa7">
+<meta property="og:title" content="Senoviq Bathware | Coming Soon">
+<meta property="og:description" content="Toilets, wash basins, urinals, taps and faucets. Opening soon.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e9aa7'/%3E%3Crect x='17' y='11' width='18' height='15' rx='3' fill='%23fff'/%3E%3Cpath d='M12 30h40c0 11-7 17-16 17h-2l2 6H24l2-6h-2c-8 0-12-6-12-17z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Manrope:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --cyan:#0e9aa7;--cyan-dark:#0a727c;--cyan-soft:#e4f5f6;
+  --ink:#000;--muted:#2b2b2b;--paper:#fff;
+  --display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
+  --body:"Manrope","Segoe UI",system-ui,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:var(--body);color:var(--ink);background:var(--paper);line-height:1.6;font-size:17px;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--cyan);outline-offset:3px;border-radius:4px}
+.wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}
+.ico{width:1.15em;height:1.15em;fill:currentColor;flex:none}
+
+header{padding:1.5rem 0}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.brand{display:flex;align-items:center;gap:.7rem;text-decoration:none;font-family:var(--display);font-weight:700;font-size:1.3rem}
+.brand svg{width:38px;height:38px;flex:none}
+.brand span{font-weight:500;color:var(--cyan-dark)}
+.call{font-weight:600;text-decoration:none;border:2px solid var(--cyan);padding:.5rem 1.1rem;border-radius:999px;transition:background .2s,color .2s;font-size:.95rem}
+.call:hover{background:var(--cyan);color:#fff}
+
+.hero{overflow:hidden;padding:clamp(2rem,6vw,4.5rem) 0 clamp(3rem,7vw,5.5rem)}
+.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:2rem;align-items:center}
+.tag{display:inline-flex;align-items:center;gap:.55rem;background:var(--cyan-soft);font-weight:600;font-size:.95rem;padding:.4rem 1rem;border-radius:999px;margin-bottom:1.5rem}
+.tag i{width:9px;height:9px;border-radius:50%;background:var(--cyan);display:block}
+h1{font-family:var(--display);font-weight:700;font-size:clamp(2.6rem,6.2vw,4.8rem);line-height:1.02;letter-spacing:-.025em}
+h1 em{font-style:normal;color:var(--cyan)}
+.lead{max-width:34rem;margin:1.5rem 0 2rem;color:var(--muted);font-size:1.15rem}
+.actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{display:inline-flex;align-items:center;gap:.55rem;cursor:pointer;font:inherit;text-decoration:none;font-weight:600;padding:.85rem 1.5rem;border-radius:999px;border:2px solid var(--cyan);background:transparent;color:var(--ink);transition:transform .15s,background .2s}
+.btn.primary{background:var(--cyan);color:#fff}
+.btn.primary:hover{background:var(--cyan-dark);border-color:var(--cyan-dark)}
+.btn.ghost:hover{background:var(--cyan-soft)}
+.btn:active{transform:scale(.97)}
+.btn .wa{color:#1da851}
+
+/* basin animation */
+.art{justify-self:center;width:min(460px,100%)}
+.art svg{width:100%;height:auto;display:block;overflow:visible}
+.ring{fill:none;stroke:var(--cyan);stroke-width:3;transform-origin:210px 258px;transform:scale(.1);opacity:0;animation:ripple 3.6s ease-out infinite}
+.ring.r2{animation-delay:1.9s}
+.ring.r1{animation-delay:1.3s}
+@keyframes ripple{0%{transform:scale(.1);opacity:0}10%{opacity:.9}100%{transform:scale(.88);opacity:0}}
+.drop{animation:fall 3.6s cubic-bezier(.5,0,.9,.6) infinite}
+@keyframes fall{0%{transform:translateY(0);opacity:0}8%{opacity:1}34%{transform:translateY(98px);opacity:1}35%,100%{transform:translateY(98px);opacity:0}}
+.water{animation:swell 3.6s ease-out infinite;transform-origin:210px 258px}
+@keyframes swell{0%,33%{transform:scale(1)}40%{transform:scale(1.03,1.12)}60%,100%{transform:scale(1)}}
+
+section{padding:clamp(2.5rem,6vw,4.5rem) 0}
+h2{font-family:var(--display);font-size:clamp(1.8rem,3.6vw,2.6rem);line-height:1.1;letter-spacing:-.02em;margin-bottom:.8rem}
+.sec-intro{max-width:36rem;color:var(--muted);margin-bottom:2.2rem}
+.band{background:var(--cyan-soft)}
+.range{list-style:none;display:grid;grid-template-columns:repeat(2,1fr);column-gap:3rem}
+.range li{display:flex;gap:1.1rem;padding:1.4rem 0;border-top:2px solid var(--cyan)}
+.range svg{width:44px;height:44px;flex:none;stroke:var(--cyan-dark);fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.range h3{font-family:var(--display);font-size:1.25rem;margin-bottom:.2rem}
+.range p{color:var(--muted);font-size:.98rem}
+
+/* quality commitment */
+.quality{text-align:center}
+.quality .label{color:var(--cyan);font-weight:600;letter-spacing:.2em;font-size:.9rem;text-transform:uppercase;margin-bottom:.8rem}
+.quality h2{font-size:clamp(2.2rem,5vw,3.6rem);margin-bottom:2.5rem}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;text-align:left}
+.card{display:flex;gap:1.1rem;align-items:flex-start;background:#fff;border-radius:18px;padding:1.5rem;box-shadow:0 6px 24px rgba(0,0,0,.09)}
+.card svg{width:46px;height:46px;flex:none;stroke:#000;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-family:var(--display);font-size:1.2rem;margin-bottom:.3rem}
+.card p{color:var(--muted);font-size:.98rem;line-height:1.5}
+
+/* footer contact */
+footer{background:var(--cyan-soft);border-top:3px solid var(--cyan);padding:1.6rem 0 1.2rem}
+.talk{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:1rem}
+.talk h2{font-size:1.15rem;margin:0}
+.links{display:flex;flex-wrap:wrap;gap:.6rem}
+.links a{display:inline-flex;align-items:center;gap:.45rem;background:#fff;text-decoration:none;font-weight:600;font-size:.95rem;padding:.5rem 1rem;border-radius:999px;border:1.5px solid var(--cyan);transition:background .2s}
+.links a:hover{background:var(--cyan);color:#fff}
+.links .wa{color:#1da851}
+.links a:hover .wa{color:#fff}
+.copy{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem;margin-top:1.1rem;padding-top:.9rem;border-top:1px solid #b9dfe2;font-size:.9rem}
+
+/* floating whatsapp */
+.fab{position:fixed;right:1.1rem;bottom:1.1rem;width:56px;height:56px;border-radius:50%;background:#25d366;color:#fff;display:grid;place-items:center;box-shadow:0 6px 18px rgba(0,0,0,.28);z-index:20;transition:transform .2s}
+.fab:hover{transform:scale(1.08)}
+.fab svg{width:30px;height:30px;fill:#fff}
+
+/* notify dialog */
+dialog{border:none;border-radius:20px;padding:1.8rem;width:min(420px,92vw);margin:auto;box-shadow:0 20px 60px rgba(0,0,0,.3)}
+dialog::backdrop{background:rgba(0,0,0,.45)}
+dialog h3{font-family:var(--display);font-size:1.4rem;margin-bottom:.3rem}
+dialog p{color:var(--muted);font-size:.95rem;margin-bottom:1rem}
+dialog label{display:block;font-weight:600;font-size:.92rem;margin:.7rem 0 .25rem}
+dialog input{width:100%;font:inherit;padding:.7rem .9rem;border:2px solid #b9dfe2;border-radius:12px}
+dialog input:focus{border-color:var(--cyan);outline:none}
+.drow{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1.3rem}
+.drow .btn{padding:.7rem 1.2rem;font-size:.95rem}
+.mail-alt{display:block;margin-top:1rem;font-size:.9rem}
+
+@media (max-width:860px){
+  .hero .wrap{grid-template-columns:1fr}
+  .art{order:-1;width:min(300px,78%)}
+  .range,.cards{grid-template-columns:1fr}
+  .call{display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  .ring,.drop,.water{animation:none}
+  .ring.r1{opacity:.6;transform:scale(.5)}
+  .drop{opacity:1;transform:translateY(60px)}
+  html{scroll-behavior:auto}
+}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="wa" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></symbol>
+</svg>
+
+<header>
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Senoviq Bathware home">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><rect width="64" height="64" rx="14" fill="#0e9aa7"/><rect x="17" y="11" width="18" height="15" rx="3" fill="#fff"/><path d="M12 30h40c0 11-7 17-16 17h-2l2 6H24l2-6h-2c-8 0-12-6-12-17z" fill="#fff"/></svg>
+      Senoviq <span>Bathware</span>
+    </a>
+    <a class="call" href="tel:+919974420008">📞 99744 20008</a>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div>
+        <p class="tag"><i></i> Coming soon</p>
+        <h1>Better bathrooms, <em>starting soon.</em></h1>
+        <p class="lead">Senoviq Bathware is getting ready to open. Toilets, wash basins, urinals, taps and faucets chosen for clean design and long life. Our full catalogue goes live shortly.</p>
+        <div class="actions">
+          <button class="btn primary" id="notifyBtn" type="button">🔔 Notify me at launch</button>
+          <a class="btn ghost" id="waBtn" href="https://wa.me/919974420008?text=Hello%20Senoviq%20Bathware%2C%20I%20would%20like%20to%20know%20more." target="_blank" rel="noopener"><svg class="ico wa"><use href="#wa"/></svg> Chat on WhatsApp</a>
+        </div>
+      </div>
+      <div class="art" aria-hidden="true">
+        <svg viewBox="0 0 440 400">
+          <rect x="20" y="345" width="400" height="20" rx="8" fill="#0e9aa7"/>
+          <path d="M335 345V140Q335 100 295 100H240Q210 100 210 130V142" fill="none" stroke="#000" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+          <rect x="322" y="318" width="26" height="27" rx="4" fill="#000"/>
+          <rect x="192" y="138" width="36" height="12" rx="4" fill="#000"/>
+          <path d="M110 255C110 330 150 345 210 345S310 330 310 255Z" fill="#fff" stroke="#000" stroke-width="3.5"/>
+          <ellipse cx="210" cy="255" rx="100" ry="18" fill="#fff" stroke="#000" stroke-width="3.5"/>
+          <ellipse class="water" cx="210" cy="258" rx="88" ry="13" fill="#0e9aa7" opacity=".4"/>
+          <circle class="ring r1" cx="210" cy="258" r="100"/>
+          <circle class="ring r2" cx="210" cy="258" r="100"/>
+          <g transform="translate(210 152)"><path class="drop" d="M0 0c-6 10-11 16-11 22a11 11 0 0 0 22 0c0-6-5-12-11-22z" fill="#0e9aa7"/></g>
+        </svg>
+      </div>
+    </div>
+  </div>
+
+  <section class="band" aria-labelledby="range-h">
+    <div class="wrap">
+      <h2 id="range-h">What we are bringing</h2>
+      <p class="sec-intro">A focused range for homes, apartments and commercial spaces.</p>
+      <ul class="range">
+        <li>
+          <svg viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="5" width="18" height="12" rx="3"/><path d="M6 21h36c0 10-6 16-14 16h-2l2 6H20l2-6h-2c-8 0-14-6-14-16z"/></svg>
+          <div><h3>Toilets (water closets)</h3><p>Easy-flush water closets with a smooth, hygienic finish.</p></div>
+        </li>
+        <li>
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M9 24h30c0 8-6 14-15 14S9 32 9 24z"/><ellipse cx="24" cy="24" rx="15" ry="4"/><path d="M5 42h38"/><path d="M24 38v4"/></svg>
+          <div><h3>Wash basins</h3><p>Table-top and counter basins that look good and clean up fast.</p></div>
+        </li>
+        <li>
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M14 6h20v12c0 10-4 18-10 22-6-4-10-12-10-22z"/><path d="M20 12h8"/><path d="M24 40v4"/></svg>
+          <div><h3>Urinals</h3><p>Water-saving urinals built for busy homes and public washrooms.</p></div>
+        </li>
+        <li>
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 14h20a8 8 0 0 1 8 8v4"/><path d="M8 14v-4M4 10h8"/><path d="M36 26v3"/><path d="M36 34c-2 3-3 4-3 6a3 3 0 0 0 6 0c0-2-1-3-3-6z"/></svg>
+          <div><h3>Taps and faucets</h3><p>Drip-free taps and faucets for basins, kitchens and wash areas.</p></div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="quality" aria-labelledby="q-h">
+    <div class="wrap">
+      <p class="label">Quality</p>
+      <h2 id="q-h">Quality Commitment</h2>
+      <div class="cards">
+        <div class="card">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M26 6h6v6h6v6h-6v6h-6v-6h-6v-6h6z"/><path d="M4 32h10l12 4h8c2 0 3 2 1 3l-9 3H14"/><path d="M4 30v14h8"/><path d="M8 8l1 3M5 11h6" /></svg>
+          <div><h3>Hygienic &amp; Durable</h3><p>Designed for lasting freshness and natural care</p></div>
+        </div>
+        <div class="card">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M14 6c-5 8-8 11-8 16a8 8 0 0 0 16 0c0-5-3-8-8-16z"/><path d="M33 12c-3 5-5 7-5 10a5 5 0 0 0 10 0c0-3-2-5-5-10z"/><path d="M38 28c-3 5-5 7-5 10a5 5 0 0 0 10 0c0-3-2-5-5-10z"/><path d="M10 26a4 4 0 0 0 4 4"/></svg>
+          <div><h3>Non-Absorbent</h3><p>Engineered with a non-absorbent surface to block moisture intrusion</p></div>
+        </div>
+        <div class="card">
+          <svg viewBox="0 0 48 48" aria-hidden="true"><path d="M14 22l8-8 12 12-8 8-6 4-8-8z"/><path d="M20 20l12 12M17 27l10 10"/><path d="M8 10l2 4M6 12h6M38 6l1 3M36.5 7.5h3"/><circle cx="36" cy="38" r="1.5"/></svg>
+          <div><h3>Easy to Clean</h3><p>Easy-to-clean surfaces for hassle-free upkeep</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer id="contact">
+  <div class="wrap">
+    <div class="talk">
+      <h2>Talk to us before we open</h2>
+      <div class="links">
+        <a href="tel:+919974420008">📞 99744 20008</a>
+        <a href="mailto:senoviqbathware@gmail.com">✉️ senoviqbathware@gmail.com</a>
+        <a href="https://wa.me/919974420008?text=Hello%20Senoviq%20Bathware%2C%20I%20would%20like%20to%20know%20more." target="_blank" rel="noopener"><svg class="ico wa"><use href="#wa"/></svg> WhatsApp</a>
+      </div>
+    </div>
+    <div class="copy">
+      <span>&copy; <span id="yr">2026</span> Senoviq Bathware. All rights reserved.</span>
+      <span>Website launching soon</span>
+    </div>
+  </div>
+</footer>
+
+<a class="fab" href="https://wa.me/919974420008?text=Hello%20Senoviq%20Bathware%2C%20I%20would%20like%20to%20know%20more." target="_blank" rel="noopener" aria-label="Chat with Senoviq Bathware on WhatsApp"><svg aria-hidden="true"><use href="#wa"/></svg></a>
+
+<dialog id="nd" aria-labelledby="nd-h">
+  <h3 id="nd-h">Get notified at launch</h3>
+  <p>Share your details and we will message you as soon as we open.</p>
+  <form id="nf">
+    <label for="nn">Your name</label>
+    <input id="nn" name="name" type="text" autocomplete="name" required>
+    <label for="nm">Mobile number</label>
+    <input id="nm" name="mobile" type="tel" inputmode="tel" autocomplete="tel" required>
+    <div class="drow">
+      <button class="btn primary" type="submit"><svg class="ico"><use href="#wa"/></svg> Send on WhatsApp</button>
+      <button class="btn ghost" type="button" id="nc">Cancel</button>
+    </div>
+    <a class="mail-alt" id="mailAlt" href="#">Prefer email? Send by email instead</a>
+  </form>
+</dialog>
+
+<script>
+(function(){
+  var NUM='919974420008', MAIL='senoviqbathware@gmail.com';
+  document.getElementById('yr').textContent=new Date().getFullYear();
+  var d=document.getElementById('nd'), f=document.getElementById('nf');
+  function msg(){
+    return 'Hello Senoviq Bathware, please notify me when you open.\nName: '+f.name.value.trim()+'\nMobile: '+f.mobile.value.trim();
+  }
+  document.getElementById('notifyBtn').addEventListener('click',function(){
+    if(d.showModal){d.showModal();}else{d.setAttribute('open','');}
+  });
+  document.getElementById('nc').addEventListener('click',function(){d.close();});
+  d.addEventListener('click',function(e){if(e.target===d)d.close();});
+  f.addEventListener('submit',function(e){
+    e.preventDefault();
+    var url='https://wa.me/'+NUM+'?text='+encodeURIComponent(msg());
+    var w=window.open(url,'_blank','noopener');
+    if(!w){window.location.href=url;}
+    d.close();
+  });
+  document.getElementById('mailAlt').addEventListener('click',function(e){
+    e.preventDefault();
+    if(!f.reportValidity()){return;}
+    window.location.href='mailto:'+MAIL+'?subject='+encodeURIComponent('Notify me about the Senoviq Bathware launch')+'&body='+encodeURIComponent(msg());
+  });
+})();
+</script>
+</body>
+</html>
